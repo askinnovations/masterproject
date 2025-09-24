@@ -10,8 +10,16 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
     )
-    ->withMiddleware(function (Middleware $middleware) {
-        //
+    // ->withMiddleware(function (Middleware $middleware) {
+    //     //
+    // })
+     ->withMiddleware(function (Middleware $middleware) {
+     
+        $middleware->alias([
+            'auth.admin' => \App\Http\Middleware\AuthenticateAdmin::class,
+            'admin.guest' => \App\Http\Middleware\RedirectIfAuthenticatedAdmin::class,
+          
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //

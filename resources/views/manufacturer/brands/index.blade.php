@@ -24,7 +24,7 @@
                 <div>
                   <h4 class="card-title">🧾 Brand List</h4>
                 </div>
-               <a href="{{ route('admin.brand.create') }}" class="btn btn-primary" id="addVoucherBtn"
+               <a href="" class="btn btn-primary" id="addVoucherBtn"
                   style="background-color: #ca2639; color: white; border: none;">
                   <i class="fas fa-plus"></i> Add
                </a>
